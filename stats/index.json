@@ -1,12 +1,12 @@
 {
-  "last_updated": "07 Dec 2026, 01:59",
+  "last_updated": "08 Dec 2026, 06:50",
   "competitions": [
     {
       "code": "t20s",
       "name": "Men's T20 Internationals",
       "format": "T20",
       "type": "international",
-      "total_matches": 3662,
+      "total_matches": 3664,
       "seasons": [
         "2004/05",
         "2005",
