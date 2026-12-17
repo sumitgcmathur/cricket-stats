@@ -1,5 +1,5 @@
 {
-  "last_updated": "17 Dec 2026, 01:31",
+  "last_updated": "17 Dec 2026, 23:46",
   "competitions": [
     {
       "code": "t20s",
@@ -88,7 +88,7 @@
       "name": "Big Bash League",
       "format": "T20",
       "type": "league",
-      "total_matches": 666,
+      "total_matches": 667,
       "seasons": [
         "2011/12",
         "2012/13",
