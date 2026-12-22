@@ -1,12 +1,12 @@
 {
-  "last_updated": "20 Dec 2026, 23:45",
+  "last_updated": "22 Dec 2026, 02:18",
   "competitions": [
     {
       "code": "t20s",
       "name": "Men's T20 Internationals",
       "format": "T20",
       "type": "international",
-      "total_matches": 3694,
+      "total_matches": 3697,
       "seasons": [
         "2004/05",
         "2005",
@@ -88,7 +88,7 @@
       "name": "Big Bash League",
       "format": "T20",
       "type": "league",
-      "total_matches": 669,
+      "total_matches": 671,
       "seasons": [
         "2011/12",
         "2012/13",
